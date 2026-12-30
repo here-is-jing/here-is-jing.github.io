@@ -1,5 +1,3 @@
-## About me
-
 [Research](research.html) | [Teaching](teaching.html) | [CV](files/cv.pdf)
 
 <div style="display: flex; flex-wrap: wrap; gap: 1.5em; align-items: flex-start;">
