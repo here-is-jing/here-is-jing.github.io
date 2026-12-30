@@ -1,5 +1,11 @@
 [Research](research.html) | [Teaching](teaching.html) | [Other Pursuits](other-pursuits.html)
 
+Hi, and welcome to my website. I'm a behavioral and experimental economist studying how information, incentives, and social settings shape the decisions people actually make.
+
+Outside of research, I'm a person of many interests. Rock climbing, free diving, and surfing keep me curious, grounded, and always willing to try again.
+
+Feel free to get in touch at [jingli@dufe.edu.cn](mailto:jingli@dufe.edu.cn).
+
 <div style="display: flex; flex-wrap: wrap; gap: 1.5em; align-items: flex-start;">
   <img src="images/jing-li-headshot.jpg" alt="Photo of Jing" width="200" style="border-radius: 4px;">
   <div style="flex: 1; min-width: 250px;">
