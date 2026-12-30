@@ -1,5 +1,5 @@
 Dongbei University of Finance and Economics
-
+![Photo of Jing](images/headshot.jpg)
 **Email:** jingli@dufe.edu.cn
 **Office:** Room 322, Shixian Ju
 
