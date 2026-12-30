@@ -4,8 +4,8 @@ My research is in behavioral and experimental economics. I use experiments to st
 
 ## Publications
 
-- **Zong, J., De Jong, E., Qiu, J., & Li, J.** (2025). Socially appropriate intervention: A cross-country investigation of third-party norm enforcement. *China Economic Review*, 94, 102459. [https://doi.org/10.1016/j.chieco.2025.102459]
-- **Li, J.** (2023). I'm feeling lucky: How randomly drawn suggested donations affect donation choice. *Economics Letters*, 223, 110971. [10.1016/j.econlet.2022.110971]
+- **Zong, J., De Jong, E., Qiu, J., & Li, J.** (2025). Socially appropriate intervention: A cross-country investigation of third-party norm enforcement. *China Economic Review*, 94, 102459. [https://doi.org/10.1016/j.chieco.2025.102459](https://doi.org/10.1016/j.chieco.2025.102459)
+- **Li, J.** (2023). I'm feeling lucky: How randomly drawn suggested donations affect donation choice. *Economics Letters*, 223, 110971. [10.1016/j.econlet.2022.110971](10.1016/j.econlet.2022.110971)
 
 ## Working papers
 
