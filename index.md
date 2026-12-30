@@ -1,4 +1,4 @@
-[Research](research.md) | [Teaching](teaching.md) | [CV](files/cv.pdf)
+[Research](research.html) | [Teaching](teaching.html) | [CV](files/cv.pdf)
 
 ## About me
 
