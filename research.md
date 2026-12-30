@@ -1,8 +1,3 @@
----
-layout: default
-title: Research
----
-
 # Research
 
 My research is in behavioral and experimental economics. I use experiments to study individual decision-making, with a focus on social and prosocial behavior, including charitable giving, third-party norm enforcement, and motivated belief updating.
