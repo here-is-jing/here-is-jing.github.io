@@ -5,7 +5,7 @@ Hi, and welcome to my website. I'm a behavioral and experimental economist study
 Feel free to get in touch at [jingli@dufe.edu.cn](mailto:jingli@dufe.edu.cn).
 
 <div style="display: flex; flex-wrap: wrap; gap: 1.5em; align-items: flex-start;">
-  <img src="images/jing-li-headshot.jpg" alt="Photo of Jing" width="200" style="border-radius: 4px;">
+  <img src="images/jing-li-headshot-box.jpg" alt="Photo of Jing" width="200" style="border-radius: 4px;">
   <div style="flex: 1; min-width: 250px;">
     <ul>
       <li><strong>2018–present</strong>: Assistant Professor, Dongbei University of Finance and Economics, Dalian, China</li>
