@@ -1,7 +1,9 @@
 [Research](research.md) | [Teaching](teaching.md) | [CV](files/cv.pdf)
 
 ## About me
+
 <img src="images/jing-li-headshot.jpg" alt="Photo of Jing" width="200">
+
 I am a behavioral and experimental economist. My research uses experiments
 to study individual decision-making, with a focus on social and prosocial
 behavior. 
