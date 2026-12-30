@@ -1,4 +1,4 @@
-[Research](research.html) | [Teaching](teaching.html) | [CV](files/cv.pdf)
+[Research](research.html) | [Teaching](teaching.html) | [Other Pursuits](other-pursuits.html)
 
 <div style="display: flex; flex-wrap: wrap; gap: 1.5em; align-items: flex-start;">
   <img src="images/jing-li-headshot.jpg" alt="Photo of Jing" width="200" style="border-radius: 4px;">
