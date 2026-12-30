@@ -1,6 +1,4 @@
-# Dr. Jing Li
-
-Assistant Professor, Dongbei University of Finance and Economics
+Dongbei University of Finance and Economics
 
 **Email:** jingli@dufe.edu.cn
 **Office:** Room 322, Shixian Ju
