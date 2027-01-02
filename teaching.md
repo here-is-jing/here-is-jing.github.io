@@ -12,7 +12,8 @@ This course studies how psychology shapes financial decisions and market outcome
 
 ### Weekly Topics
 
-- [Syllabus](https://here-is-jing.github.io/investment-behavior/Syllabus.html)
+[Syllabus](https://here-is-jing.github.io/investment-behavior/Syllabus.html); [Resources](https://here-is-jing.github.io/investment-behavior/resource.html)
+
 - [Week 1: Introduction](https://here-is-jing.github.io/investment-behavior/week1.html)
 - [Week 2: Decisions Under Risk](https://here-is-jing.github.io/investment-behavior/week2.html)
 - [Week 3: From Expected Utility to Prospect Theory](https://here-is-jing.github.io/investment-behavior/week3.html)
