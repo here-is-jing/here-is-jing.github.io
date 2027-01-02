@@ -24,5 +24,5 @@ Daily notes on everything I learn.
 - **2027-01-02**: [Post title](./blog/2027-01-02.md)
   *One-sentence summary of what you learned.*
 
-- **2027-01-01**: [Post title](/blog/2027-01-01.html)
-  *One-sentence summary of what you learned.*
+- **2027-01-01**: [Lauren Tan's Prompts for AI Coding Agents](/blog/2027-01-01.html)
+  *Tried one of her prompts when designing Hoodies and T-shirts for ACL people.*
