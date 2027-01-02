@@ -1,8 +1,3 @@
----
-layout: default
-title: What Did I Learn Today
----
-
 # What did I learn today?
 
 Daily notes on everything I learn.
