@@ -305,7 +305,7 @@ These assume a codebase. The underlying move may still help.
 ## Designs
 
 ### ACL t-shirts
-![ACL t-shirt design](../blog-images/ACL-Tshirts.png)
+![ACL t-shirt design](blog/blog-images/ACL-Tshirts.png)
 
 ### ACL hoodies set 1
 ![ACL hoodie design](../blog-images/ACL-Hoodies.png)
