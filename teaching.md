@@ -1,12 +1,38 @@
+---
+title: Teaching
+---
+
 # Teaching
 
-## Current courses
+## Behavioral Investment
 
-- **Investment Behavior**, 2026–2027, Semester 2
-- <li>
-  <a href="https://here-is-jing.github.io/investment-behavior/Syllabus.html">
-    Syllabus
-  </a>
-</li>
+**Level:** Undergraduate, school of finance, mainly juniors and seniors
 
-- **Corporate Finance**, 2026–2027, Semester 1
+This course studies how psychology shapes financial decisions and market outcomes. It is organized around three pillars: **preferences**, **beliefs**, and **decision processes**. Applications cover asset pricing, corporate finance, and household finance. The course also takes a wider view of investing: investing in yourself, creating value through operational assets, and buying into value through financial assets.
+
+### Weekly Topics
+
+- [Week 1: Introduction](https://here-is-jing.github.io/investment-behavior/week1.html)
+- [Week 2: Decisions Under Risk](https://here-is-jing.github.io/investment-behavior/week2.html)
+- [Week 3: From Expected Utility to Prospect Theory](https://here-is-jing.github.io/investment-behavior/week3.html)
+- [Week 4: Applications of Prospect Theory](https://here-is-jing.github.io/investment-behavior/week4.html)
+- [Week 5: Time Preferences, Standard Theory and Anomalies](https://here-is-jing.github.io/investment-behavior/week5.html)
+- [Week 6: Time Preferences, From Standard to Behavioral Models](https://here-is-jing.github.io/investment-behavior/week6.html)
+- [Week 7: Applications of Time Preferences](https://here-is-jing.github.io/investment-behavior/week7.html)
+- [Week 8: Social Preferences and Applications](https://here-is-jing.github.io/investment-behavior/week8.html)
+- [Week 9: Self-Reflection Report](https://here-is-jing.github.io/investment-behavior/week9.html) *(submission milestone)*
+- [Week 10: Standard Models of Beliefs and Belief Anomalies](https://here-is-jing.github.io/investment-behavior/week10.html)
+- [Week 11: Behavioral Models of Beliefs](https://here-is-jing.github.io/investment-behavior/week11.html)
+- [Week 12: Applications of Beliefs in Finance](https://here-is-jing.github.io/investment-behavior/week12.html)
+- [Week 13: Standard Versus Non-Standard Decision Processes](https://here-is-jing.github.io/investment-behavior/week13.html)
+- [Week 14: Cognitive Foundations of Preferences](https://here-is-jing.github.io/investment-behavior/week14.html)
+- [Week 15: Neuroeconomics of Financial Decision Making](https://here-is-jing.github.io/investment-behavior/week15.html)
+- [Week 16: AI and Behavioral Decision Making](https://here-is-jing.github.io/investment-behavior/week16.html)
+- [Week 17: Course Overview](https://here-is-jing.github.io/investment-behavior/week17.html)
+- Week 18: No class
+- Weeks 19–20: Exam window (held in week 19 or 20, at the university's scheduled time)
+
+### Assessment
+
+- **Self-reflection report (Week 9):** submitted on the educational platform
+- **Final exam:** held in the exam window; format and weight to be confirmed
