@@ -296,3 +296,26 @@ These assume a codebase. The underlying move may still help.
 - **06, 10, 11, 28, 36:** writing, teaching explanations, and speaking
 - **20, 35, 38, 41:** research notes, course planning, feedback, and project setup
 - **33:** pilot experiments, blind class comparisons, and design testing
+
+## Designs
+
+### ACL t-shirts
+![ACL t-shirt design](../blog-images/ACL-Tshirts.png)
+
+### ACL hoodies set 1
+![ACL hoodie design](../blog-images/ACL-Hoodies.png)
+
+### ACL hoodies set 2
+![ACL hoodie design](../blog-images/ACL-promotion.png)
+
+### Good Set hoodies (light)
+![Good Set light hoodie design](../blog-images/GoodSet-Hoodies-light.png)
+
+### Good Set "Live Well Climb" t-shirts
+![Good Set Live Well Climb t-shirt design](../blog-images/GoodSet-LiveWellClimb-Tshirts.png)
+
+### Good Set "Live Well Climb" hoodies
+![Good Set Live Well Climb hoodie design](../blog-images/GoodSet-LiveWellClimb-Hoodies.png)
+
+### Good Set "Live Well Climb" tie-dye
+![Good Set Live Well Climb tie-dye design](../blog-images/GoodSet-LiveWellClimb-tiedye.png)
