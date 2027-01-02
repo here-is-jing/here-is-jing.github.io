@@ -1,4 +1,4 @@
-[Research](research.html) | [Teaching](teaching.html) | [What Did I Learn Today](what-did-i-learn-today.html) | [Other Pursuits](other-pursuits.html)
+[Research](research.html) | [Teaching](teaching.html) | [What Did I Learn Today](blog/what-did-i-learn-today.html) | [Other Pursuits](other-pursuits.html)
 
 Hi, and welcome to my website. I'm a behavioral and experimental economist studying how information, incentives, and social settings shape the decisions people actually make.
 
