@@ -11,7 +11,17 @@ title: Teaching
 This course studies how psychology shapes financial decisions and market outcomes. It is organized around three pillars: **preferences**, **beliefs**, and **decision processes**. Applications cover asset pricing, corporate finance, and household finance. The course also takes a wider view of investing: investing in yourself, creating value through operational assets, and buying into value through financial assets.
 
 ### Weekly Topics
-
+<ul>
+  <li><a href="https://here-is-jing.github.io/investment-behavior/syllabus.html">Syllabus</a></li>
+  <li><a href="https://here-is-jing.github.io/investment-behavior/week2.html">Week 2: Rational Choice and Its Limits</a></li>
+  <li><a href="https://here-is-jing.github.io/investment-behavior/week3.html">Week 3: Heuristics and Biases</a></li>
+  <li><a href="https://here-is-jing.github.io/investment-behavior/week4.html">Week 4: Loss Aversion and Prospect Theory</a></li>
+  <li><a href="https://here-is-jing.github.io/investment-behavior/week5.html">Week 5: Overconfidence and Trading</a></li>
+  <li><a href="https://here-is-jing.github.io/investment-behavior/week6.html">Week 6: Herding and Market Sentiment</a></li>
+  <li><a href="https://here-is-jing.github.io/investment-behavior/week7.html">Week 7: Mental Accounting and Framing</a></li>
+  <li><a href="https://here-is-jing.github.io/investment-behavior/week8.html">Week 8: Behavioral Portfolio Construction</a></li>
+</ul>
+- [Syllabus](https://here-is-jing.github.io/investment-behavior/Syllabus.html)
 - [Week 1: Introduction](https://here-is-jing.github.io/investment-behavior/week1.html)
 - [Week 2: Decisions Under Risk](https://here-is-jing.github.io/investment-behavior/week2.html)
 - [Week 3: From Expected Utility to Prospect Theory](https://here-is-jing.github.io/investment-behavior/week3.html)
