@@ -56,7 +56,7 @@ This course introduces the core principles of corporate financial decision-makin
 - Week 9: Midterm Exam
 - [Week 10: Capital Budgeting Decision Criteria](https://here-is-jing.github.io/corporate-finance/week10.html)
 - [Week 11: Cash Flow Forecasting](https://here-is-jing.github.io/corporate-finance/week11.html)
-  - [Depreciation Methods](https://here-is-jing.github.io/corporate-finance/depreciation.html)
+  - [Depreciation Methods](https://here-is-jing.github.io/corporate-finance/lectures/depreciation.html)
   - [Cash Flow From Assets (CFFA)](https://here-is-jing.github.io/corporate-finance/cffa.html)
   - [Operating Cash Flow (OCF)](https://here-is-jing.github.io/corporate-finance/ocf.html)
   - [Net Capital Expenditure](https://here-is-jing.github.io/corporate-finance/net-capex.html)
